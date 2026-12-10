@@ -1,0 +1,4 @@
+exp12 {'One alpha (g1)': 6.592, 'Alpha per iteration (it)': 6.585, 'Alpha per iteration and bit degree (deg)': 6.533, 'Weight per message and iteration (edge)': 6.535, 'Paper structure, float-trained (full)': 6.442, 'Paper structure, <= 2 CSD digits': 6.465, 'Paper structure, 1 CSD digit (power of two)': 6.476, 'Paper structure, QAT at 6 bits': 6.471, 'Normalized MS (core, cfg alpha)': 6.59} 209
+exp4 {'Normalized MS 4-bit, alpha re-tuned': None, 'Paper structure 4-bit, post-training quantised': None, 'Paper structure 4-bit, QAT': None, 'Alpha per iteration 4-bit, post-training quantised': None, 'Alpha per iteration 4-bit, QAT': None, 'One alpha 6-bit (reference)': 6.588, '_nms4': None} 330
+exp7 {'Multiloss, equal weights': (6.583, {5.0: 1.1011, 6.0: 1.0289, 7.0: 1.0059}), 'Loss weighted to early iterations (16:8:4:2:1)': (6.583, {5.0: 1.1011, 6.0: 1.0289, 7.0: 1.0059}), 'Loss on last iteration only': (6.56, {5.0: 1.1262, 6.0: 1.0379, 7.0: 1.008})} 402
+done 402

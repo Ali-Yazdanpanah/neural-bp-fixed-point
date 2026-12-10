@@ -1,0 +1,3 @@
+Warning: Design contains feedback wires, which require delta cycles during evaluation.
+Warning: Design contains feedback wires, which require delta cycles during evaluation.
+{"frames_per_snr": 5000, "iterations": 5, "frames_with_any_mismatch": {"nms_const@2.0": 0, "nms_prog@2.0": 0, "neural_const_vs_prog@2.0": 0, "neural_prog@2.0": 0, "nms_const@4.0": 0, "nms_prog@4.0": 0, "neural_const_vs_prog@4.0": 0, "neural_prog@4.0": 0, "nms_const@6.0": 0, "nms_prog@6.0": 0, "neural_const_vs_prog@6.0": 0, "neural_prog@6.0": 0}}

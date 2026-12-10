@@ -1,0 +1,104 @@
+{
+ "nms_const": {
+  "xc7": {
+   "LUT": 3471,
+   "CARRY4": 801,
+   "DSP48E1": 0,
+   "MUXF7/8": 43
+  },
+  "ecp5": {
+   "LUT4": 4062,
+   "CCU2C": 1634,
+   "MULT18X18D": 0,
+   "FF_total": 816,
+   "FF_io_and_pipeline": 816,
+   "weight_bits": 0,
+   "Fmax_MHz": 26.02
+  }
+ },
+ "nms_prog": {
+  "xc7": {
+   "LUT": 7475,
+   "CARRY4": 885,
+   "DSP48E1": 0,
+   "MUXF7/8": 54
+  },
+  "ecp5": {
+   "LUT4": 10371,
+   "CCU2C": 1954,
+   "MULT18X18D": 0,
+   "FF_total": 822,
+   "FF_io_and_pipeline": 822,
+   "weight_bits": 6,
+   "Fmax_MHz": 22.58
+  }
+ },
+ "neural_const": {
+  "xc7": {
+   "LUT": 4203,
+   "CARRY4": 1098,
+   "DSP48E1": 0,
+   "MUXF7/8": 41
+  },
+  "ecp5": {
+   "LUT4": 4325,
+   "CCU2C": 1925,
+   "MULT18X18D": 0,
+   "FF_total": 876,
+   "FF_io_and_pipeline": 876,
+   "weight_bits": 0,
+   "Fmax_MHz": 27.54
+  }
+ },
+ "neural_prog": {
+  "xc7": {
+   "LUT": 12365,
+   "CARRY4": 1818,
+   "DSP48E1": 0,
+   "MUXF7/8": 82
+  },
+  "ecp5": {
+   "LUT4": 15149,
+   "CCU2C": 3404,
+   "MULT18X18D": 0,
+   "FF_total": 1536,
+   "FF_io_and_pipeline": 1536,
+   "weight_bits": 660,
+   "Fmax_MHz": 23.18
+  }
+ },
+ "fa3": {
+  "xc7": {
+   "LUT": 2505,
+   "CARRY4": 420,
+   "DSP48E1": 0,
+   "MUXF7/8": 17
+  },
+  "ecp5": {
+   "LUT4": 2999,
+   "CCU2C": 1096,
+   "MULT18X18D": 0,
+   "FF_total": 531,
+   "FF_io_and_pipeline": 531,
+   "weight_bits": -93,
+   "Fmax_MHz": 52.75
+  }
+ },
+ "sc_g1": {
+  "xc7": {
+   "LUT": 3884,
+   "CARRY4": 934,
+   "DSP48E1": 0,
+   "MUXF7/8": 45
+  },
+  "ecp5": {
+   "LUT4": 4014,
+   "CCU2C": 1652,
+   "MULT18X18D": 0,
+   "FF_total": 876,
+   "FF_io_and_pipeline": 879,
+   "weight_bits": 3,
+   "Fmax_MHz": 28.03
+  }
+ }
+}

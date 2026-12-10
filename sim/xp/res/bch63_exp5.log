@@ -1,0 +1,2 @@
+alphas {'18 checks (standard H)': 0.375, '21 checks (shifts)': 0.4375, '32 checks (shifts)': 0.25, '42 checks (shifts)': 0.25, '63 checks (shifts)': 0.1875} 905
+done {'18 checks (standard H)': (5.772, 432), '21 checks (shifts)': (5.578, 504), '32 checks (shifts)': (5.48, 768), '42 checks (shifts)': (5.343, 1008), '63 checks (shifts)': (5.211, 1512)} 2742

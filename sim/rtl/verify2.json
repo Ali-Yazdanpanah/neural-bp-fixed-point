@@ -1,0 +1,56 @@
+{
+ "sc_it": {
+  "frames_per_snr": 2000,
+  "iterations": 5,
+  "frames_with_mismatch": {
+   "2.0": 0,
+   "4.0": 0,
+   "6.0": 0
+  }
+ },
+ "neural_mux": {
+  "frames_per_snr": 2000,
+  "iterations": 5,
+  "frames_with_mismatch": {
+   "2.0": 0,
+   "4.0": 0,
+   "6.0": 0
+  }
+ },
+ "sc_g1": {
+  "frames_per_snr": 2000,
+  "iterations": 5,
+  "frames_with_mismatch": {
+   "2.0": 0,
+   "4.0": 0,
+   "6.0": 0
+  }
+ },
+ "sc_deg": {
+  "frames_per_snr": 2000,
+  "iterations": 5,
+  "frames_with_mismatch": {
+   "2.0": 0,
+   "4.0": 0,
+   "6.0": 0
+  }
+ },
+ "sc_edge": {
+  "frames_per_snr": 2000,
+  "iterations": 5,
+  "frames_with_mismatch": {
+   "2.0": 0,
+   "4.0": 0,
+   "6.0": 0
+  }
+ },
+ "neural_csd": {
+  "frames_per_snr": 2000,
+  "iterations": 5,
+  "frames_with_mismatch": {
+   "2.0": 0,
+   "4.0": 0,
+   "6.0": 0
+  }
+ }
+}

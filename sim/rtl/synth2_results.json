@@ -1,0 +1,57 @@
+{
+ "sc_g1": {
+  "LUT": 3884,
+  "CARRY4": 934,
+  "MUXF7/8": 45
+ },
+ "sc_it": {
+  "LUT": 5178,
+  "CARRY4": 1492,
+  "MUXF7/8": 31
+ },
+ "sc_deg": {
+  "LUT": 5433,
+  "CARRY4": 1463,
+  "MUXF7/8": 78
+ },
+ "sc_edge": {
+  "LUT": 5210,
+  "CARRY4": 1426,
+  "MUXF7/8": 85
+ },
+ "neural_mux": {
+  "LUT": 8198,
+  "CARRY4": 2365,
+  "MUXF7/8": 79
+ },
+ "neural_csd": {
+  "LUT": 11674,
+  "CARRY4": 2477,
+  "MUXF7/8": 76
+ },
+ "neural_const_csd": {
+  "LUT": 3973,
+  "CARRY4": 994,
+  "MUXF7/8": 28
+ },
+ "nms_oc5": {
+  "LUT": 4329,
+  "CARRY4": 997,
+  "MUXF7/8": 67
+ },
+ "nms_oc9": {
+  "LUT": 8160,
+  "CARRY4": 1799,
+  "MUXF7/8": 130
+ },
+ "fa3": {
+  "LUT": 2505,
+  "CARRY4": 420,
+  "MUXF7/8": 17
+ },
+ "nms_oc15": {
+  "LUT": 13863,
+  "CARRY4": 3084,
+  "MUXF7/8": 149
+ }
+}
